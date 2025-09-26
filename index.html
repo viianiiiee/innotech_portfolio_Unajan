@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnoTech Solutions</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-gradient" href="#">InnoTech</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Video Background -->
+  <section id="hero" class="position-relative text-center text-white">
+    <video autoplay muted loop playsinline poster="img/bg.jpg"
+           class="position-absolute w-100 h-100 object-fit-cover">
+      <source src="img/bg.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="position-relative d-flex align-items-center justify-content-center vh-100 bg-dark bg-opacity-50">
+      <div class="container fade-in">
+        <h1 class="display-3 fw-bold">Innovating for Tomorrow</h1>
+        <p class="lead mt-3">We build modern solutions that empower businesses in the digital age.</p>
+        <a href="#services" class="btn btn-primary btn-lg mt-4">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services py-5">
+    <div class="container text-center">
+      <h2 class="mb-3 fade-in">Our Services</h2>
+      <p class="mb-5 fade-in">Delivering technology-driven solutions to help your business succeed</p>
+      <div class="row g-4">
+        <div class="col-md-4 fade-in">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">Web Development</h3>
+              <p class="card-text">Responsive and high-performance websites tailored to your brand and business objectives.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">Mobile Applications</h3>
+              <p class="card-text">Custom mobile apps for iOS and Android designed to deliver seamless user experiences.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="card-title">UI/UX Design</h3>
+              <p class="card-text">Engaging and user-friendly designs that prioritize accessibility, usability, and creativity.</p>
+              <a href="#" class="btn btn-outline-primary btn-sm">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio py-5 bg-dark">
+    <div class="container text-center">
+      <h2 class="mb-3 fade-in">Our Portfolio</h2>
+      <p class="mb-5 fade-in">Some of the projects we’ve built for our clients</p>
+      <div class="row g-4">
+        <div class="col-md-4 fade-in">
+          <div class="portfolio-card shadow-sm h-100">
+            <img src="img/pic1.jpg" class="card-img-top" alt="Portfolio Project 1">
+            <div class="card-body">
+              <h3 class="card-title">Portfolio Project 1</h3>
+              <p class="card-text">A feature-rich online platform designed with performance and scalability in mind.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="portfolio-card shadow-sm h-100">
+            <img src="img/pic2.jpg" class="card-img-top" alt="Portfolio Project 2">
+            <div class="card-body">
+              <h3 class="card-title">Portfolio Project 2</h3>
+              <p class="card-text">A mobile app solution focused on usability, accessibility, and fast performance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="portfolio-card shadow-sm h-100">
+            <img src="img/pic3.jpg" class="card-img-top" alt="Portfolio Project 3">
+            <div class="card-body">
+              <h3 class="card-title">Portfolio Project 3</h3>
+              <p class="card-text">Creative branding and design strategies to help businesses stand out.</p>
+            </div>
+          </div>
+        </div>
+      </div>  
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact" class="contact py-5 fade-in">
+    <div class="container">
+      <h2 class="text-center mb-4">Get in Touch</h2>
+      <form class="needs-validation mx-auto" novalidate style="max-width: 500px;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="name" name="name" required>
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+          <div class="invalid-feedback">Please enter a valid email address.</div>
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Your Message</label>
+          <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+          <div class="invalid-feedback">Please enter your message.</div>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-4 mt-5">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="#" class="mx-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="mx-2"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="mx-2"><i class="bi bi-linkedin"></i></a>
+      </div>
+      <div>
+        &copy; 2025 InnoTech Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Scroll Animation Script -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(fader => observer.observe(fader));
+  </script>
+</body>
+</html>
