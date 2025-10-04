@@ -1,0 +1,122 @@
+:root {
+  --pink: #ff4d94;
+  --pink-dark: #e60073;
+  --teal: #2ed1c9;
+  --charcoal: #121212;
+  --dark-gray: #1f1f1f;
+  --light-text: #e0e0e0;
+  --muted-text: #aaa;
+}
+
+/* Global */
+body {
+  background: var(--charcoal);
+  color: var(--light-text);
+  font-family: "Inter", "Poppins", sans-serif;
+  line-height: 1.7;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, rgba(18,18,18,0.9), rgba(255,77,148,0.3), rgba(46,209,201,0.3)),
+              url("../img/bg.jpg") center/cover no-repeat;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(45deg, var(--pink), var(--teal));
+  border: none;
+  border-radius: 40px;
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(45deg, var(--pink-dark), var(--teal));
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255,77,148,0.4);
+}
+
+/* Services */
+.services {
+  background: var(--dark-gray);
+  border-radius: 16px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.services h2 {
+  color: var(--pink);
+}
+
+.services .card {
+  background: var(--charcoal);
+  border: none;
+  color: var(--light-text);
+  transition: 0.3s;
+}
+
+.services .card:hover {
+  box-shadow: 0 8px 25px rgba(46,209,201,0.3);
+}
+
+/* Portfolio */
+.portfolio h2 {
+  color: var(--teal);
+}
+
+.portfolio-card {
+  background: var(--dark-gray);
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(255,77,148,0.3);
+}
+
+/* Contact */
+.contact {
+  background: var(--dark-gray);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.contact h2 {
+  color: var(--pink);
+}
+
+.contact .form-control {
+  background: var(--charcoal);
+  border: 1px solid #333;
+  color: #fff;
+}
+
+.contact .form-control:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 0.2rem rgba(46,209,201,0.25);
+}
+
+/* Footer */
+.footer {
+  background: var(--dark-gray);
+  color: var(--muted-text);
+}
+
+.footer a {
+  color: var(--teal);
+}
+
+.footer a:hover {
+  color: var(--pink);
+}
